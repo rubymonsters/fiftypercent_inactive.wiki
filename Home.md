@@ -12,3 +12,13 @@ To Do's
 - [ ] About Page
 - [ ] Prefill the Events Formular by Looking for Twitter (?)
 - [ ] Import Existing Data
+
+Categories:
+
+- title, description
+- separate link
+
+
+
+
+
