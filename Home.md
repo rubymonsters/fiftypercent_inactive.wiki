@@ -10,3 +10,5 @@ To Do's
 - [ ] Layout & Navigation For Index Page 
 - [ ] AGB, Impressum
 - [ ] About Page
+- [ ] Prefill the Events Formular by Looking for Twitter (?)
+- [ ] Import Existing Data
