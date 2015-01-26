@@ -1,7 +1,7 @@
 
 To Do's
 
-- [x] Pagination on Index Page
+- [ ] Pagination on Index Page
 - [ ] Filter Events For Specific Criteria
 - [ ] Login-System
 - [ ] Keep Track of Events Happening Every Year --> Create Graphs
