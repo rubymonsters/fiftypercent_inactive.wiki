@@ -1,7 +1,9 @@
 
 To Do's
 
-- [ ] Pagination on Index Page
+- [x] Pagination on Index Page
+- [ ] Make events taggable through UI
+- [ ] Style the tags and individual event pages
 - [ ] Filter Events For Specific Criteria
 - [ ] Login-System
 - [ ] Keep Track of Events Happening Every Year --> Create Graphs
