@@ -4,10 +4,10 @@ To Do's
 - [x] Pagination on Index Page
 - [ ] Make events taggable through UI
 - [ ] Style the tags and individual event pages
-- [ ] Filter Events For Specific Criteria
-- [ ] Login-System
+- [x] Filter Events For Specific Criteria
+- [x] Login-System
 - [ ] Keep Track of Events Happening Every Year --> Create Graphs
-- [ ] Create Categories for Events, To Filter Them
+- [x] Create Categories for Events To Filter Them
 - [ ] Contact Page & Formular For Sending Information
 - [ ] Layout & Navigation For Index Page 
 - [ ] AGB, Impressum
