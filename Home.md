@@ -2,7 +2,7 @@
 To Do's
 
 - [x] Pagination on Index Page
-- [ ] Make events taggable through UI
+- [x] Make events taggable through UI
 - [ ] Style the tags and individual event pages
 - [x] Filter Events For Specific Criteria
 - [x] Login-System
